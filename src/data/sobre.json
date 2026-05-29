@@ -1,0 +1,107 @@
+{
+  "seo": {
+    "title": "Sobre",
+    "description": "Conheça o Studio Arte Casa, um site de DIY, design e reformas práticas para transformar ambientes com planejamento.",
+    "image": "/images/studio-arte-casa-hero.png"
+  },
+  "hero": {
+    "label": "Sobre o studio",
+    "title": "Design possível",
+    "titleAccent": "para casas de verdade",
+    "subtitle": "Criamos conteúdos para ajudar você a enxergar potencial nos ambientes, planejar mudanças com clareza e executar projetos com acabamento bonito."
+  },
+  "story": {
+    "label": "Nossa proposta",
+    "title": "Curadoria para",
+    "titleAccent": "renovar melhor",
+    "paragraphs": [
+      "O Studio Arte Casa nasceu para aproximar design de interiores, reforma e DIY da rotina real. A ideia é simples: explicar escolhas que deixam a casa mais bonita sem transformar cada decisão em um mistério caro.",
+      "Falamos de pintura, revestimentos, iluminação, organização, marcenaria simples, plantas, composição visual e pequenos ajustes que mudam muito a percepção de um ambiente.",
+      "Nosso objetivo é ajudar você a planejar antes de comprar, medir antes de furar e combinar antes de acumular. Casa boa é aquela que funciona para quem mora nela."
+    ],
+    "stats": [
+      {
+        "number": "5",
+        "label": "categorias"
+      },
+      {
+        "number": "4",
+        "label": "etapas"
+      },
+      {
+        "number": "30+",
+        "label": "ideias"
+      },
+      {
+        "number": "DIY",
+        "label": "prático"
+      }
+    ]
+  },
+  "values": {
+    "label": "Nossos critérios",
+    "title": "O que guia cada projeto",
+    "subtitle": "Cada conteúdo busca equilibrar beleza, função, custo e manutenção.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Função primeiro",
+        "text": "Antes da tendência, vem o uso real: circulação, rotina, limpeza, conforto e durabilidade."
+      },
+      {
+        "number": "02",
+        "title": "Acabamento honesto",
+        "text": "Preferimos soluções bem executadas a truques que ficam bonitos por uma semana e cansam depois."
+      },
+      {
+        "number": "03",
+        "title": "Orçamento consciente",
+        "text": "Mostramos onde vale investir, onde economizar e como evitar compras que não conversam entre si."
+      },
+      {
+        "number": "04",
+        "title": "Casa com identidade",
+        "text": "Ambientes devem contar a história de quem mora neles, com textura, luz, objetos e escolhas pessoais."
+      }
+    ]
+  },
+  "timeline": {
+    "label": "Como ajudamos",
+    "title": "Da ideia ao ambiente pronto",
+    "items": [
+      {
+        "year": "Observar",
+        "title": "Entender o problema do ambiente",
+        "text": "Antes de mudar tudo, olhe luz, fluxo, pontos de bagunça, medidas e o que realmente incomoda."
+      },
+      {
+        "year": "Planejar",
+        "title": "Definir paleta, materiais e prioridades",
+        "text": "Um bom projeto pequeno também precisa de lista, orçamento, ordem de execução e margem para imprevistos."
+      },
+      {
+        "year": "Executar",
+        "title": "Fazer por etapas com critério",
+        "text": "Pintura, prateleiras, iluminação, revestimentos e decoração entram em uma sequência que evita retrabalho."
+      },
+      {
+        "year": "Finalizar",
+        "title": "Ajustar detalhes que dão vida",
+        "text": "Têxtil, plantas, organizadores, objetos afetivos e luz de apoio deixam o espaço pronto para morar."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Pronto para planejar",
+    "titleAccent": "sua próxima mudança?",
+    "text": "Explore guias e projetos para escolher melhor antes de comprar, furar ou pintar.",
+    "ctaPrimary": {
+      "text": "Ver projetos",
+      "href": "/blog"
+    },
+    "ctaSecondary": {
+      "text": "Fale conosco",
+      "href": "/contato"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Studio Arte Casa",
+  "description": "Ideias de DIY, design de interiores e reformas inteligentes para transformar a casa com beleza, planejamento e boas escolhas.",
+  "url": "https://www.studioartecasa.com.br/",
+  "author": "Studio Arte Casa",
+  "language": "pt-BR",
+  "logo": "/images/studio-arte-casa-logo.svg",
+  "footerLogo": "/images/studio-arte-casa-logo-footer.svg",
+  "favicon": "/favicon.svg",
+  "logoMark": "SAC",
+  "ctaText": "Ver projetos",
+  "ctaHref": "/blog",
+  "theme": {
+    "primary": "#4f6f52",
+    "accent": "#b6653c",
+    "font": "outfit",
+    "dark": "#25221f"
+  },
+  "social": {
+    "instagram": "",
+    "twitter": "",
+    "facebook": "",
+    "pinterest": "",
+    "youtube": ""
+  },
+  "contact": {
+    "email": "contato@studioartecasa.com.br",
+    "phone": "",
+    "address": "Brasil",
+    "name": "Studio Arte Casa"
+  },
+  "legal": {
+    "terms_last_updated": "",
+    "privacy_last_updated": ""
+  },
+  "phone": "",
+  "address": "Brasil",
+  "ai": {
+    "openaiKey": ""
+  },
+  "footer": {
+    "copyright": "@2026",
+    "description": ""
+  },
+  "seo": {
+    "title": "Studio Arte Casa",
+    "description": "DIY, design, organização e reformas práticas para criar ambientes bonitos, funcionais e possíveis."
+  }
+}

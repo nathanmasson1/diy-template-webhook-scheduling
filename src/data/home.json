@@ -1,0 +1,107 @@
+{
+  "hero": {
+    "badge": "DIY, design e reformas sem drama",
+    "title": "Projetos de casa com cara de ateliê",
+    "subtitle": "O Studio Arte Casa traduz reforma, decoração e marcenaria simples em guias visuais para você planejar melhor, escolher materiais com segurança e transformar cada ambiente no seu ritmo.",
+    "ctaPrimary": {
+      "text": "Explorar projetos",
+      "href": "/blog"
+    },
+    "ctaSecondary": {
+      "text": "Conhecer o studio",
+      "href": "/sobre"
+    },
+    "image": "/images/studio-arte-casa-hero.png",
+    "stats": [
+      {
+        "number": "DIY",
+        "label": "ideias para fazer em casa"
+      },
+      {
+        "number": "48h",
+        "label": "projetos de fim de semana"
+      },
+      {
+        "number": "BR",
+        "label": "soluções para casas reais"
+      }
+    ]
+  },
+  "socialProof": {
+    "stats": [
+      {
+        "number": "30",
+        "suffix": "+",
+        "label": "guias práticos",
+        "detail": "pintura, organização, decoração e reforma leve"
+      },
+      {
+        "number": "4",
+        "suffix": "",
+        "label": "frentes de projeto",
+        "detail": "planejar, comprar, executar e finalizar"
+      },
+      {
+        "number": "100",
+        "suffix": "%",
+        "label": "casa possível",
+        "detail": "soluções bonitas sem obra infinita"
+      },
+      {
+        "number": "0",
+        "suffix": "",
+        "label": "achismo caro",
+        "detail": "decisões com medida, paleta e material"
+      }
+    ],
+    "brands": [
+      "Pintura",
+      "Marcenaria fácil",
+      "Antes e depois",
+      "Organização",
+      "Banheiros",
+      "Cozinhas",
+      "Pequenos espaços"
+    ]
+  },
+  "postsGrid": {
+    "label": "Projetos em destaque",
+    "title": "Ideias para renovar sem perder o controle",
+    "subtitle": "Tutoriais, checklists e inspirações para tirar projetos do papel com escolhas bonitas, custo consciente e acabamento caprichado.",
+    "limit": 6,
+    "ctaText": "Ver todos os projetos",
+    "ctaHref": "/blog"
+  },
+  "about": {
+    "label": "Sobre o Studio Arte Casa",
+    "title": "Reforma boa começa",
+    "titleAccent": "antes da primeira demolição",
+    "text1": "A gente acredita que uma casa bonita nasce de observação, medidas certas e escolhas coerentes. O visual importa, mas a rotina manda.",
+    "text2": "Aqui você encontra guias de pintura, decoração, layout, organização, iluminação e reformas leves para transformar ambientes sem depender de uma obra gigante.",
+    "ctaPrimary": {
+      "text": "Conhecer o studio",
+      "href": "/sobre"
+    },
+    "ctaSecondary": {
+      "text": "Falar sobre projeto",
+      "href": "/contato"
+    },
+    "features": [
+      {
+        "number": "01",
+        "title": "Planeje o ambiente",
+        "description": "Mapeie medidas, luz, circulação e uso real antes de comprar tinta, móveis ou revestimentos."
+      },
+      {
+        "number": "02",
+        "title": "Escolha materiais",
+        "description": "Compare acabamentos, durabilidade, manutenção e custo para evitar arrependimento depois da instalação."
+      },
+      {
+        "number": "03",
+        "title": "Finalize com personalidade",
+        "description": "Texturas, objetos, plantas e luz deixam o espaço pronto para morar, não apenas bonito para foto."
+      }
+    ]
+  }
+}

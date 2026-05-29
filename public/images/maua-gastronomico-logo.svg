@@ -1,0 +1,8 @@
+<svg width="320" height="72" viewBox="0 0 320 72" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">Studio Arte Casa</title>
+  <rect x="4" y="8" width="56" height="56" rx="12" fill="#25221F"/>
+  <path d="M18 44L32 19L46 44" stroke="#EFE4D4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M24 35H40" stroke="#B6653C" stroke-width="4" stroke-linecap="round"/>
+  <text x="76" y="33" fill="#25221F" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700">Studio Arte</text>
+  <text x="76" y="55" fill="#4F6F52" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-style="italic">Casa</text>
+</svg>

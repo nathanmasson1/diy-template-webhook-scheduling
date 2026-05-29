@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "label": "Início",
+      "href": "/",
+      "showCategories": false
+    },
+    {
+      "label": "Projetos",
+      "href": "/blog",
+      "showCategories": true
+    },
+    {
+      "label": "DIY",
+      "href": "/blog?cat=diy"
+    },
+    {
+      "label": "Reformas",
+      "href": "/blog?cat=reformas"
+    },
+    {
+      "label": "Decoração",
+      "href": "/blog?cat=decoracao"
+    },
+    {
+      "label": "Sobre",
+      "href": "/sobre"
+    },
+    {
+      "label": "Contato",
+      "href": "/contato"
+    }
+  ]
+}

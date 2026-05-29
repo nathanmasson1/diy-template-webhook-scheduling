@@ -1,0 +1,27 @@
+[
+  {
+    "name": "DIY",
+    "slug": "diy",
+    "description": "Projetos manuais de fim de semana com passo a passo, ferramentas simples e bom acabamento"
+  },
+  {
+    "name": "Reformas",
+    "slug": "reformas",
+    "description": "Planejamento, materiais e soluções para renovar ambientes sem perder prazo e orçamento"
+  },
+  {
+    "name": "Decoração",
+    "slug": "decoracao",
+    "description": "Paletas, composições, texturas e objetos para dar identidade aos espaços"
+  },
+  {
+    "name": "Organização",
+    "slug": "organizacao",
+    "description": "Layouts, armários, prateleiras e rotinas para uma casa mais funcional"
+  },
+  {
+    "name": "Materiais",
+    "slug": "materiais",
+    "description": "Guias de tintas, revestimentos, iluminação, metais e acabamentos"
+  }
+]

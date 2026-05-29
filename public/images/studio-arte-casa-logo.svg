@@ -1,0 +1,13 @@
+<svg width="340" height="76" viewBox="0 0 340 76" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Studio Arte Casa</title>
+  <desc id="desc">Logo do Studio Arte Casa com monograma de casa, compasso e traço artesanal.</desc>
+  <rect x="2" y="8" width="60" height="60" rx="16" fill="#25221F"/>
+  <path d="M18 40.5L32 23L46 40.5" stroke="#EFE4D4" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M23.5 40V52H40.5V40" stroke="#EFE4D4" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M27 45.5H37" stroke="#B6653C" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="48" cy="20" r="4" fill="#C99A45"/>
+  <path d="M84 24H152" stroke="#B6653C" stroke-width="2" stroke-linecap="round"/>
+  <text x="82" y="46" fill="#25221F" font-family="Outfit, Arial, Helvetica, sans-serif" font-size="26" font-weight="800" letter-spacing="0">Studio Arte</text>
+  <text x="233" y="46" fill="#4F6F52" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-style="italic">Casa</text>
+  <text x="84" y="62" fill="#726B62" font-family="Outfit, Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="2.6">DIY • DESIGN • REFORMAS</text>
+</svg>
